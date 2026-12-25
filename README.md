@@ -67,4 +67,9 @@ This project analyzes the retail sales performance of Meridian Home & Garden Co.
 
 ## Conclusion
 
-This project demonstrates the use of
+-This project demonstrates the use of Power BI to transform retail data into meaningful business insights through data modeling, DAX calculations, interactive dashboards, and performance analysis.
+
+## Author
+
+Harleen Padda
+Data Analytics | Business Intelligence | Business Analytics
